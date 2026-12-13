@@ -96,8 +96,8 @@ github.com/elazarl/goproxy v1.7.2 h1:Y2o6urb7Eule09PjlhQRGNsqRfPmYI3KKQLFpCAV3+o
 github.com/elazarl/goproxy v1.7.2/go.mod h1:82vkLNir0ALaW14Rc399OTTjyNREgmdL2cVoIbS6XaE=
 github.com/emirpasic/gods v1.18.1 h1:FXtiHYKDGKCW2KzwZKx0iC0PQmdlorYgdFG9jPXJ1Bc=
 github.com/emirpasic/gods v1.18.1/go.mod h1:8tpGGwCnJ5H4r6BWwaV6OrWmMoPhUl5jm/FMNAnJvWQ=
-github.com/ericcornelissen/go-gha-models v0.10.0 h1:/oMxW3QNpHYqqlWvKvmh/G8689Vuqsct1ucfwckFf5s=
-github.com/ericcornelissen/go-gha-models v0.10.0/go.mod h1:TJtURem79TeTbkWDoHpj0rl68leP/Z0g2V8MoFSJG90=
+github.com/ericcornelissen/go-gha-models v0.11.0 h1:dJE6v3nO5fxzzz/pu1faYh/s34vr8zXxZBbZUsKVsPs=
+github.com/ericcornelissen/go-gha-models v0.11.0/go.mod h1:TJtURem79TeTbkWDoHpj0rl68leP/Z0g2V8MoFSJG90=
 github.com/erofs/go-erofs v0.3.1 h1:Sux82Jq9yvyYhIoLgSHDp741p/+370HsOj9dAh1+VVs=
 github.com/erofs/go-erofs v0.3.1/go.mod h1:XkSeN9MHszGd4+3gcEjadJLYHCQpWzJ7/8yznzMuzJs=
 github.com/fatih/color v1.19.0 h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w=
