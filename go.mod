@@ -3,7 +3,7 @@ module github.com/ericcornelissen/ades
 go 1.27.0
 
 require (
-	github.com/ericcornelissen/go-gha-models v0.10.0
+	github.com/ericcornelissen/go-gha-models v0.11.0
 	github.com/gtramontina/ooze v0.2.0
 	github.com/mxschmitt/playwright-go v0.6401.0
 	github.com/rogpeppe/go-internal v1.16.0
