@@ -3,8 +3,8 @@
 name: ades CodeQL config
 
 packs:
-  - githubsecuritylab/codeql-go-libs@0.2.1
-  - githubsecuritylab/codeql-go-queries@0.2.1
+  - githubsecuritylab/codeql-go-libs@0.9.2
+  - githubsecuritylab/codeql-go-queries@0.9.2
 
 queries:
   - uses: security-extended
