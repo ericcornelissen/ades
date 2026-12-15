@@ -13,6 +13,7 @@ require (
 
 require (
 	4d63.com/gochecknoinits v0.0.0-20210416043744-25bb07f6e4e3 // indirect
+	codeberg.org/polyfloyd/go-errorlint v1.9.1 // indirect
 	dario.cat/mergo v1.0.2 // indirect
 	fillmore-labs.com/zerolint v0.0.16 // indirect
 	github.com/BurntSushi/toml v1.5.0 // indirect
@@ -106,7 +107,6 @@ require (
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/pjbgf/sha1cd v0.6.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
-	github.com/polyfloyd/go-errorlint v1.8.0 // indirect
 	github.com/quasilyte/go-ruleguard v0.4.5 // indirect
 	github.com/quasilyte/gogrep v0.5.0 // indirect
 	github.com/quasilyte/regex/syntax v0.0.0-20210819130434-b3f0c404a727 // indirect
@@ -162,6 +162,7 @@ require (
 
 tool (
 	4d63.com/gochecknoinits
+	codeberg.org/polyfloyd/go-errorlint
 	fillmore-labs.com/zerolint
 	github.com/alexkohler/dogsled/cmd/dogsled
 	github.com/alexkohler/nakedret/v2/cmd/nakedret
@@ -179,7 +180,6 @@ tool (
 	github.com/kunwardeep/paralleltest
 	github.com/mdempsky/unconvert
 	github.com/nishanths/exhaustive/cmd/exhaustive
-	github.com/polyfloyd/go-errorlint
 	github.com/reproducible-containers/diffoci/cmd/diffoci
 	github.com/tetafro/godot/cmd/godot
 	github.com/tomarrell/wrapcheck/v2/cmd/wrapcheck
