@@ -2,6 +2,7 @@
 
 * text=auto
 
+.github/workflows/gha.sum -diff
 axe.min.js -diff
 go.sum -diff
 gremlins.min.js -diff
