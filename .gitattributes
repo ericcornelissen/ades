@@ -3,4 +3,5 @@
 * text=auto
 
 axe.min.js -diff
+go.sum -diff
 gremlins.min.js -diff
