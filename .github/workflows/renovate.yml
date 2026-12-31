@@ -1,8 +1,6 @@
 name: Renovate
 on:
-  pull_request:
-    branches:
-    - renovate/**
+  pull_request: ~
   push:
     branches:
     - renovate/**
