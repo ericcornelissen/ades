@@ -481,7 +481,13 @@ func TaskTest(t *T) error {
 // Run mutation tests.
 func TaskTestMutation(t *T) error {
 	t.Log("Mutation testing...")
-	return t.Exec(`go test -tags=mutation`)
+	return t.Exec(`
+		go tool gremlins unleash
+			--threshold-mcover 100
+			--output-statuses "lctsre"
+			--exclude-files "tasks.go"
+			--exclude-files "^web"
+	`)
 }
 
 // Run tests in a random order.
