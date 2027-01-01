@@ -152,7 +152,7 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 	honnef.co/go/tools v0.8.2 // indirect
-	mvdan.cc/unparam v0.0.0-20261229132213-79af313b9d3c // indirect
+	mvdan.cc/unparam v0.0.0-20261231181639-17297b22914e // indirect
 )
 
 tool (
