@@ -3,4 +3,7 @@
 * text=auto
 
 axe.min.js -diff
+capabilities.json -diff
+gha.sum -diff
+go.sum -diff
 gremlins.min.js -diff

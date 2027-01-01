@@ -7,18 +7,18 @@ appreciate your efforts to responsibly disclose your findings. Due to the
 non-funded and open-source nature of the project, we take a best-efforts
 approach when it comes to engaging with security reports.
 
-This document should be considered expired after 2027-01-01. If you are reading
-this after that date you should try to find an up-to-date version in the
-official source repository.
+This document should be considered expired after 2027-06-01. If you are reading
+this after that date, try to find an up-to-date version in the official source
+repository.
 
-## Suported Versions
+## Supported Versions
 
 Only the latest release of the project is supported with security updates.
 
 ## Reporting a Vulnerability
 
 To report a security issue in a supported version or the development head of the
-project, either:
+project, either (in order of preference):
 
 - [Report it through GitHub][new github advisory], or
 - Send an email to [ericornelissen+security@gmail.com] with the terms "SECURITY"
@@ -36,7 +36,7 @@ in doubt, report the issue privately.
 ### When to Report
 
 Consider if the issue you found really is a security concern. Below you can find
-guidelines for what is and isn't considered a security issue. Any issue that
+guidelines for what is and is not considered a security issue. Any issue that
 does not fall into one of the listed categories should be reported based on your
 own judgement. If in doubt, report the issue privately.
 
@@ -47,9 +47,10 @@ publicly because it is not considered sensitive.
 
 - Violations of the confidentiality of analyzed files.
 - Violations of availability due to analyzed files.
-- Insecure suggestions or snippets in the documentation.
-- Security misconfigurations in the continuous integration pipeline or software
-  supply chain.
+- Insecure suggestions or snippets in the documentation, unless explicitly
+  stated.
+- Security misconfigurations in the continuous integration and delivery pipeline
+  or software supply chain.
 
 #### Out of Scope
 
@@ -61,7 +62,7 @@ publicly because it is not considered sensitive.
 
 Try to include as many of the following items as possible in a security report:
 
-- An explanation of the problem
+- An explanation of the issue
 - A proof of concept exploit
 - A suggested severity
 - Relevant [CWE] identifiers
@@ -69,6 +70,7 @@ Try to include as many of the following items as possible in a security report:
 - The earliest affected version
 - A suggested patch
 - An automated regression test
+- A fuzz input seed or test
 
 [cwe]: https://cwe.mitre.org/
 
@@ -87,20 +89,22 @@ is considered untrusted.
 ## Advisories
 
 An advisory will be created only if a vulnerability affects at least one
-released versions of the project. The affected versions range of an advisory
+released version of the project. The affected version range of an advisory
 will by default include all unsupported versions of the project at the time of
 disclosure.
 
 All advisories are listed in the table below, ordered most to least recent by
 publication date.
 
-| ID               | Date       | Affected versions | Patched versions |
-| :--------------- | :--------- | :---------------- | :--------------- |
-| -                | -          | -                 | -                |
-
-_This table is ordered most to least recent._
+| ID               | Date       | Affected version(s) | Patched version(s) | Credit |
+| :--------------- | :--------- | :------------------ | :----------------- | :----- |
+| -                | -          | -                   | -                  | -      |
 
 ## Acknowledgments
+
+If you conduct a security audit of this project we would like to acknowledge it.
+If you found a security issue, you will be credited in the advisory. If you find
+nothing but the audit report is publicly available we will acknowledge it too.
 
 We would like to publicly thank the following reporters:
 

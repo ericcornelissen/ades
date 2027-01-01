@@ -3,15 +3,23 @@
   "labels": ["dependencies"],
   "packageRules": [
     {
+      "matchManagers": ["dockerfile"],
+      "schedule": "* 0-4 * * 1-5",
+      "minimumReleaseAge": "2 days",
+      "prConcurrentLimit": 1
+    },
+    {
       "matchManagers": ["github-actions"],
       "addLabels": ["ci/cd"],
-      "schedule": "* 0-4 * * *",
+      "schedule": "* 0-4 * * 1-5",
+      "minimumReleaseAge": "2 days",
       "prConcurrentLimit": 1
     },
     {
       "matchManagers": ["gomod"],
       "postUpdateOptions": ["gomodTidy"],
-      "schedule": "* 0-4 * * *",
+      "schedule": "* 0-4 * * 1-5",
+      "minimumReleaseAge": "2 days",
       "prConcurrentLimit": 1
     }
   ]

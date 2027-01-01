@@ -84,3 +84,13 @@ Every new rule needs to be tested. The rule id, title, and description are teste
 `appliesTo` and `extractFrom` functions require dedicated unit tests. For this, it is recommended to
 follow the lead of the tests for existing rules. Additionally, a test case should be added to the
 `test/rules.txtar` test file.
+
+---
+
+## AI Use Policy
+
+This project does not accept AI contributions. Such submissions will be closed
+directly. If there was a misjudgement, leave a comment on the closed item.
+
+If you find yourself wondering if what you're submitting is an AI contribution,
+it probably is.
